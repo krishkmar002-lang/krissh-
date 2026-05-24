@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Krish's Professional Portfolio. Electronics & Communication Engineering (ECE) Student at Galgotias University specializing in VLSI Design, ASIC Flow, and FPGA Engineering.">
+  <meta name="keywords" content="Krish, ECE, VLSI, ASIC, FPGA, Semiconductor, Chip Design, Verilog, VHDL, Cadence, Vivado, Galgotias University, RTL Design, Physical Design">
+  <meta name="author" content="Krish">
+  
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Krish | VLSI Design & Semiconductor Chip Engineer Portfolio">
+  <meta property="og:description" content="Personal portfolio website of Krish, showcasing semiconductor layouts, ASIC flows, FPGA prototyping, and RTL design.">
+  <meta property="og:url" content="https://krishportfolio.dev"> <!-- Placeholder link -->
+  <meta property="og:image" content="assets/profile_photo.jpg">
+
+  <title>Krish | VLSI & Semiconductor Chip Engineer Portfolio</title>
+  
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="style.css">
+  
+  <!-- Favicon placeholder (using SVG code) -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚡</text></svg>">
+</head>
+<body>
+
+  <!-- Custom Cursor Glow Element (Desktop only) -->
+  <div class="cursor-glow"></div>
+
+  <!-- Interactive Node/Circuit Background Canvas -->
+  <canvas id="bg-canvas"></canvas>
+
+  <!-- Ambient Glowing Blobs & Tech Grid -->
+  <div class="tech-grid"></div>
+  <div class="ambient-blob blob-1"></div>
+  <div class="ambient-blob blob-2"></div>
+
+  <!-- Header & Navigation Bar -->
+  <header>
+    <div class="container nav-container">
+      <a href="#home" class="logo" id="nav-logo">KRISH</a>
+      
+      <!-- Hamburger Menu for Mobile -->
+      <button class="mobile-nav-toggle" aria-label="Toggle Menu">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </button>
+
+      <nav class="nav-menu">
+        <ul>
+          <li><a href="#home" class="nav-link active">Home</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#experience" class="nav-link">Experience</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Main Content Wrapper -->
+  <main>
+    
+    <!-- 1. Hero Section -->
+    <section id="home" class="hero">
+      <div class="container hero-content">
+        <div class="hero-subtitle">Galgotias University</div>
+        <h1 class="hero-title">KRISH</h1>
+        
+        <!-- Animated typing subheader -->
+        <div class="hero-typed-title">
+          <span class="typed-text"></span><span class="typed-cursor">&nbsp;</span>
+        </div>
+        
+        <p class="hero-desc">
+          Passionate Electronics & Communication Engineering student at Galgotias University specializing in VLSI design, digital system synthesis, and FPGA prototyping. Designing high-performance digital circuits, writing optimized RTL, and exploring modern silicon architectures.
+        </p>
+        
+        <div class="hero-buttons">
+          <a href="#projects" class="btn btn-primary">
+            View Projects 
+            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+          </a>
+          <a href="#contact" class="btn btn-secondary">Contact Me</a>
+          <a href="#" class="btn btn-secondary" id="resume-download" onclick="alert('Curriculum Vitae / Resume download started! (Demo placeholder)'); return false;">
+            Resume 
+            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+          </a>
+        </div>
+      </div>
+      
+      <!-- Mouse scroll indicator -->
+      <div class="scroll-indicator">
+        <span>Scroll</span>
+        <div class="mouse">
+          <div class="wheel"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. About Me Section -->
+    <section id="about" class="container">
+      <div class="about-grid fade-up">
+        <div class="about-text">
+          <h2>About Me</h2>
+          <p>
+            I am an Electronics & Communication Engineering (ECE) student at Galgotias University specializing in microelectronics, VLSI design, and digital system synthesis. I enjoy designing custom processor logic, writing RTL in Verilog/VHDL, routing physical layouts, and simulating circuit timing constraints.
+          </p>
+          <p>
+            My engineering coursework combined with hands-on labs in EDA tools has equipped me with a robust understanding of both front-end logic verification and back-end physical design flows. I thrive in projects involving silicon architecture modeling and hardware description synthesis.
+          </p>
+          
+          <div class="about-details">
+            <div class="detail-item">
+              <span class="detail-label">Degree</span>
+              <span class="detail-value">B.Tech ECE</span>
+            </div>
+            <div class="detail-item">
+              <span class="detail-label">Institution</span>
+              <span class="detail-value">Galgotias University</span>
+            </div>
+            <div class="detail-item">
+              <span class="detail-label">Interests</span>
+              <span class="detail-value">VLSI Layout, ASIC Flow, FPGAs</span>
+            </div>
+            <div class="detail-item">
+              <span class="detail-label">Strengths</span>
+              <span class="detail-value">Verilog, SystemVerilog, VHDL</span>
+            </div>
+          </div>
+        </div>
+        
+        <div class="about-graphics">
+          <div class="profile-decor"></div>
+          <div class="profile-wrapper">
+            <img src="assets/profile_photo.jpg" alt="Krish's Portrait" class="profile-avatar">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Skills Section -->
+    <section id="skills" class="container">
+      <h2 class="fade-up">My Tech Stack</h2>
+      <div class="skills-grid">
+        
+        <!-- Category 1: HDLs & Scripting -->
+        <div class="skills-category glass-card fade-up">
+          <h3>
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg>
+            HDLs & Scripting
+          </h3>
+          <div class="skill-list">
+            <div class="skill-badge">Verilog HDL</div>
+            <div class="skill-badge">SystemVerilog</div>
+            <div class="skill-badge">VHDL</div>
+            <div class="skill-badge">C/C++ (SysC)</div>
+            <div class="skill-badge">Tcl Scripting</div>
+            <div class="skill-badge">Assembly (8085/8086)</div>
+            <div class="skill-badge">Python</div>
+          </div>
+        </div>
+
+        <!-- Category 2: EDA Tools & Platforms -->
+        <div class="skills-category glass-card fade-up">
+          <h3>
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="8" rx="2" ry="2"></rect><rect x="2" y="14" width="20" height="8" rx="2" ry="2"></rect><line x1="6" y1="6" x2="6.01" y2="6"></line><line x1="6" y1="18" x2="6.01" y2="18"></line></svg>
+            EDA Tools & Hardware
+          </h3>
+          <div class="skill-list">
+            <div class="skill-badge">Xilinx Vivado</div>
+            <div class="skill-badge">ModelSim / QuestaSim</div>
+            <div class="skill-badge">Cadence Virtuoso</div>
+            <div class="skill-badge">Synopsys Design Compiler</div>
+            <div class="skill-badge">LTspice</div>
+            <div class="skill-badge">Basys 3 & PYNQ FPGAs</div>
+            <div class="skill-badge">Proteus</div>
+          </div>
+        </div>
+
+        <!-- Category 3: VLSI Core Competencies -->
+        <div class="skills-category glass-card fade-up">
+          <h3>
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22c5.523 0 10-4.477 10-10S17.523 2 12 2 2 6.477 2 12s4.477 10 10 10z"></path><path d="M12 6v6l4 2"></path></svg>
+            Core VLSI Focus
+          </h3>
+          <div class="skill-list">
+            <div class="skill-badge">RTL Design & Synthesis</div>
+            <div class="skill-badge">ASIC Physical Design</div>
+            <div class="skill-badge">Digital VLSI Design</div>
+            <div class="skill-badge">Static Timing Analysis (STA)</div>
+            <div class="skill-badge">Computer Architecture</div>
+            <div class="skill-badge">CMOS Analog IC Design</div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- 4. Projects Section -->
+    <section id="projects" class="container">
+      <h2 class="fade-up">Featured Projects</h2>
+      <div class="projects-grid">
+        
+        <!-- Project 1: RISC-V Core -->
+        <div class="project-card glass-card fade-up">
+          <div class="project-image-container">
+            <img src="assets/project_riscv_core.png" alt="RISC-V CPU Core simulation preview" class="project-image">
+            <div class="project-overlay"></div>
+          </div>
+          <div class="project-info">
+            <div class="project-tech">
+              <span class="tech-tag">Verilog HDL</span>
+              <span class="tech-tag">Vivado</span>
+              <span class="tech-tag">GTKWave</span>
+              <span class="tech-tag">RTL design</span>
+            </div>
+            <h3 class="project-title">RISC-V 32-Bit Processor Core</h3>
+            <p class="project-desc">
+              Designed and simulated a single-cycle 32-bit RISC-V CPU core implementing the RV32I base integer instruction set. Verified instruction fetch, decode, register files, and ALU arithmetic blocks using custom testbenches.
+            </p>
+            <div class="project-links">
+              <a href="#" class="project-link" onclick="alert('Directing to repository... (Demo link)'); return false;">
+                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                RTL Code
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 2: FPGA Traffic Light Controller -->
+        <div class="project-card glass-card fade-up">
+          <div class="project-image-container">
+            <img src="assets/project_fpga_controller.png" alt="FPGA Board controller preview" class="project-image">
+            <div class="project-overlay"></div>
+          </div>
+          <div class="project-info">
+            <div class="project-tech">
+              <span class="tech-tag">VHDL</span>
+              <span class="tech-tag">Basys 3 FPGA</span>
+              <span class="tech-tag">Vivado</span>
+              <span class="tech-tag">FSM Design</span>
+            </div>
+            <h3 class="project-title">FPGA Traffic Light Controller</h3>
+            <p class="project-desc">
+              Implemented a multi-intersection traffic light controller using synchronous finite state machine (FSM) structures. Synthesized the VHDL code and mapped the hardware outputs to LEDs on a Basys 3 FPGA board.
+            </p>
+            <div class="project-links">
+              <a href="#" class="project-link" onclick="alert('Directing to repository... (Demo link)'); return false;">
+                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                RTL Code
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 3: CMOS 8-Bit SAR ADC -->
+        <div class="project-card glass-card fade-up">
+          <div class="project-image-container">
+            <img src="assets/project_cmos_adc.png" alt="Cadence Virtuoso layout simulation" class="project-image">
+            <div class="project-overlay"></div>
+          </div>
+          <div class="project-info">
+            <div class="project-tech">
+              <span class="tech-tag">Cadence Virtuoso</span>
+              <span class="tech-tag">LTspice</span>
+              <span class="tech-tag">Analog VLSI</span>
+              <span class="tech-tag">CMOS Layout</span>
+            </div>
+            <h3 class="project-title">CMOS 8-Bit SAR ADC Design</h3>
+            <p class="project-desc">
+              Designed and simulated an 8-bit Successive Approximation Register (SAR) ADC at schematic and physical layout levels. Verified timing constraints and comparator margins using standard CMOS technology files.
+            </p>
+            <div class="project-links">
+              <a href="#" class="project-link" onclick="alert('Directing to schematics... (Demo link)'); return false;">
+                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                Layout Schematic
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 4: Configurable UART Core -->
+        <div class="project-card glass-card fade-up">
+          <div class="project-image-container" style="background: linear-gradient(135deg, #1f2235, #2a2e45); display: flex; align-items: center; justify-content: center;">
+            <div style="text-align: center; color: var(--accent-secondary);">
+              <svg xmlns="http://www.w3.org/2000/svg" width="80" height="80" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="opacity: 0.7;"><path d="M2 10h3l2.5-6L11 20l2.5-12 1.5 5 2-3h5"></path></svg>
+              <h4 style="margin-top: 10px; font-family: var(--font-headings); font-size: 1.1rem; color: var(--text-primary);">SystemVerilog Module</h4>
+            </div>
+            <div class="project-overlay"></div>
+          </div>
+          <div class="project-info">
+            <div class="project-tech">
+              <span class="tech-tag">SystemVerilog</span>
+              <span class="tech-tag">ModelSim</span>
+              <span class="tech-tag">Timing Analysis</span>
+              <span class="tech-tag">Verification</span>
+            </div>
+            <h3 class="project-title">Configurable UART Core</h3>
+            <p class="project-desc">
+              Programmed a configurable Universal Asynchronous Receiver-Transmitter (UART) IP core. Wrote modular verification testbenches in SystemVerilog to verify baud rate registers and register status flags.
+            </p>
+            <div class="project-links">
+              <a href="#" class="project-link" onclick="alert('Directing to repository... (Demo link)'); return false;">
+                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                RTL Code
+              </a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- 5. Experience / Achievements Section -->
+    <section id="experience" class="container">
+      <h2 class="fade-up">Achievements & Events</h2>
+      <div class="timeline">
+        
+        <!-- Timeline Item 1: ASIC Hackathon -->
+        <div class="timeline-item fade-up">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card glass-card">
+            <div class="timeline-date">Nov 2025</div>
+            <h3 class="timeline-title">ASIC Design Hackathon Finalist</h3>
+            <div class="timeline-org">National Microelectronics Techfest</div>
+            <p class="timeline-desc">
+              Led a 3-member team to design a high-speed synchronous FIFO memory buffer in SystemVerilog. Optimized the gate counts, ran RTL simulation timing checks, and resolved timing constraint violations.
+            </p>
+          </div>
+        </div>
+
+        <!-- Timeline Item 2: CAD Training -->
+        <div class="timeline-item fade-up">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card glass-card">
+            <div class="timeline-date">Aug 2025</div>
+            <h3 class="timeline-title">CMOS Layout & Simulation Specialist</h3>
+            <div class="timeline-org">Semiconductor Lab Certification Program</div>
+            <p class="timeline-desc">
+              Completed advanced training on CMOS schematic capture, transient timing simulations, and physical layout DRC/LVS physical verification checks using Cadence Virtuoso tools.
+            </p>
+          </div>
+        </div>
+
+        <!-- Timeline Item 3: Lab Assistant -->
+        <div class="timeline-item fade-up">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card glass-card">
+            <div class="timeline-date">Mar 2025</div>
+            <h3 class="timeline-title">VLSI Lab Coordinator</h3>
+            <div class="timeline-org">Galgotias Electronics Engineering Lab</div>
+            <p class="timeline-desc">
+              Assisted in configuring FPGA development kits for undergraduate ASIC courses. Guided students in compiling RTL, resolving synthesis warnings, and interpreting gate schematic reports.
+            </p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- 6. Education Section -->
+    <section id="education" class="container">
+      <h2 class="fade-up">Education</h2>
+      <div class="education-container glass-card fade-up">
+        <div class="edu-card">
+          <div class="edu-meta">
+            <span class="edu-year">2023 - 2027</span>
+            <span class="edu-gpa">Current CGPA: 8.5/10</span>
+          </div>
+          <div class="edu-details">
+            <h3>B.Tech in Electronics & Communication Engineering</h3>
+            <div class="edu-inst">Galgotias University, Greater Noida</div>
+            <p class="contact-info-desc">
+              Acquiring core knowledge in VLSI design, semiconductor devices, computer organization, digital logic layout, and Static Timing Analysis. Bridging hardware description code with physical silicon boundaries.
+            </p>
+            
+            <div class="edu-coursework">
+              <h4>Relevant Coursework</h4>
+              <div class="course-grid">
+                <div class="course-item">Digital VLSI Design</div>
+                <div class="course-item">ASIC & FPGA Architectures</div>
+                <div class="course-item">Computer Organization & Architecture</div>
+                <div class="course-item">CMOS Analog IC Design</div>
+                <div class="course-item">Microprocessors & Assembly</div>
+                <div class="course-item">Solid State Devices</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. Contact Section -->
+    <section id="contact" class="container">
+      <h2 class="fade-up">Get In Touch</h2>
+      <div class="contact-container fade-up">
+        
+        <div class="contact-info">
+          <p class="contact-info-desc">
+            I am actively seeking ASIC/FPGA design internships, physical design opportunities, and silicon engineering collaborations. If you want to connect regarding chip design projects, timing analysis, or RTL coding, drop a message!
+          </p>
+          
+          <div class="contact-methods">
+            <div class="contact-method-item">
+              <div class="contact-icon-wrapper">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+              </div>
+              <div class="contact-method-text">
+                <span class="contact-method-label">Email</span>
+                <a href="mailto:krish@example.com" class="contact-method-value">krish@example.com</a>
+              </div>
+            </div>
+            
+            <div class="contact-method-item">
+              <div class="contact-icon-wrapper">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+              </div>
+              <div class="contact-method-text">
+                <span class="contact-method-label">Location</span>
+                <span class="contact-method-value">Greater Noida, UP, India</span>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Social Icons -->
+          <div class="social-links">
+            <a href="https://github.com" target="_blank" class="social-icon" aria-label="GitHub">
+              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+            </a>
+            <a href="https://linkedin.com" target="_blank" class="social-icon" aria-label="LinkedIn">
+              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+            </a>
+            <a href="mailto:krish@example.com" class="social-icon" aria-label="Email Direct">
+              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"></rect><path d="M22 4L12 12.01L2 4"></path></svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Contact Form Card -->
+        <div class="contact-form-wrapper glass-card">
+          <form class="contact-form">
+            <div class="form-group">
+              <label for="name" class="form-label">Name</label>
+              <input type="text" id="name" class="form-input" placeholder="Your name" required>
+            </div>
+            
+            <div class="form-group">
+              <label for="email" class="form-label">Email</label>
+              <input type="email" id="email" class="form-input" placeholder="your.email@example.com" required>
+            </div>
+            
+            <div class="form-group">
+              <label for="message" class="form-label">Message</label>
+              <textarea id="message" class="form-textarea" placeholder="Hi Krish, I'd love to connect with you regarding..." required></textarea>
+            </div>
+            
+            <button type="submit" class="btn btn-primary" style="margin-top: 0.5rem; width: 100%;">
+              Send Message
+            </button>
+            <div class="form-status"></div>
+          </form>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container footer-container">
+      <div class="logo" style="font-size: 1.2rem;">KRISH</div>
+      <div class="footer-text">
+        &copy; 2026 Designed & Developed by <a href="#home" style="color: var(--accent); font-weight: 500;">Krish</a>
+      </div>
+    </div>
+    <div class="footer-glow"></div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="app.js"></script>
+</body>
+</html>
